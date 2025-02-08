@@ -113,7 +113,7 @@ Transform:
   m_GameObject: {fileID: 1915452587439777477}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.13, y: 0.88, z: 0}
+  m_LocalPosition: {x: -0.13, y: 1.26, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -642,7 +642,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3162957350246719632}
   m_Layer: 0
-  m_Name: LayoutSpecter
+  m_Name: LayoutSpecterV2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -695,9 +695,9 @@ Transform:
   m_GameObject: {fileID: 8230656632788321428}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.23, y: -0.63, z: 0}
-  m_LocalScale: {x: 0.9685, y: 0.9685, z: 0.9685}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 0.23, y: 1.33, z: 0}
+  m_LocalScale: {x: 0.9800001, y: 0.9800001, z: 0.9800001}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 3162957350246719632}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -813,9 +813,9 @@ Transform:
   m_GameObject: {fileID: 9000208741247283898}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.1, y: 0.31, z: 0}
-  m_LocalScale: {x: 0.7198, y: 0.7198, z: 0.7198}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 0.61, y: 1.18, z: 0}
+  m_LocalScale: {x: 0.89000005, y: 0.89000005, z: 0.89000005}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 3162957350246719632}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
