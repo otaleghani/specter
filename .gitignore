@@ -72,11 +72,29 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
+# Excluded binary media, fonts, and Unity metadata
 *.meta
 *.asset
 *.png
-*.jpeg
 *.PNG
+*.jpg
+*.JPG
+*.jpeg
 *.JPEG
-ProjectSettings/
+*.psd
+*.PSD
 *.mp3
+*.MP3
+*.wav
+*.WAV
+*.ogg
+*.OGG
+*.aiff
+*.AIFF
+*.ttf
+*.TTF
+*.otf
+*.OTF
+!Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+ProjectSettings/
+/[Aa]ssets/TextMesh Pro/Examples & Extras/
